@@ -9,7 +9,8 @@ terraform {
     bucket = "devopswithaws.store"
     key    = "provisioners"
     region = "us-east-1"
-    dynamodb_table = "devopswithaws-locking"
+    encrypt      = true
+    use_lockfile = true
   }
 }
 
